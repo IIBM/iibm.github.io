@@ -1,54 +1,133 @@
 <!DOCTYPE html>
-<html lang="en-us">
+<html lang="es">
   <head>
-    <meta charset="UTF-8">
-    <title>Instituto de Ingeniería Biomédica by IIBM</title>
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" type="text/css" href="stylesheets/normalize.css" media="screen">
-    <link href='http://fonts.googleapis.com/css?family=Open+Sans:400,700' rel='stylesheet' type='text/css'>
-    <link rel="stylesheet" type="text/css" href="stylesheets/stylesheet.css" media="screen">
-    <link rel="stylesheet" type="text/css" href="stylesheets/github-light.css" media="screen">
+    <meta name="description" content="Instituto de Ingeniería Biomédica: investigación, enseñanza y comunidad.">
+    <meta name="theme-color" content="#153d3b">
+    <title>Instituto de Ingeniería Biomédica | IIBM</title>
+    <link rel="stylesheet" href="stylesheets/stylesheet.css">
   </head>
   <body>
-    <section class="page-header">
-      <h1 class="project-name">Instituto de Ingeniería Biomédica</h1>
-      <h2 class="project-tagline">IIBM</h2>
-    </section>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="IIBM, ir al inicio">
+          <img src="files/logoiibm.svg" alt="" width="605" height="165">
+        </a>
+        <nav class="main-nav" aria-label="Navegación principal">
+          <a href="#novedades">Novedades</a>
+          <a href="#investigacion">Investigación</a>
+          <a href="#materias">Materias</a>
+          <a href="#historia">Historia</a>
+          <a href="#organizacion">Organización <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
 
-    <section class="main-content">
-      <h3>
-<a id="welcome-to-github-pages" class="anchor" href="#welcome-to-github-pages" aria-hidden="true"><span class="octicon octicon-link"></span></a>Welcome to GitHub Pages.</h3>
+    <main id="contenido">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-line"></span> INSTITUTO DE INGENIERÍA BIOMÉDICA</p>
+            <h1 id="hero-title">La ingeniería al<br>servicio de la <em>vida.</em></h1>
+            <p class="hero-description">Un espacio de encuentro entre la ingeniería, la ciencia y la salud.</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="#investigacion">Conocé nuestra investigación <span aria-hidden="true">↗</span></a>
+              <a class="text-link light-link" href="#historia">Sobre el instituto <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <svg viewBox="0 0 560 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="280" cy="240" r="177" stroke="currentColor" stroke-opacity=".22"/>
+              <circle cx="280" cy="240" r="135" stroke="currentColor" stroke-opacity=".22"/>
+              <circle cx="280" cy="240" r="91" stroke="currentColor" stroke-opacity=".22"/>
+              <path d="M56 240H504M280 16V464M122 82L438 398M438 82L122 398" stroke="currentColor" stroke-opacity=".15"/>
+              <ellipse cx="280" cy="240" rx="177" ry="65" transform="rotate(-35 280 240)" stroke="currentColor" stroke-opacity=".58"/>
+              <ellipse cx="280" cy="240" rx="177" ry="65" transform="rotate(35 280 240)" stroke="currentColor" stroke-opacity=".58"/>
+              <path d="M101 240H181L203 240L220 208L242 275L263 222L280 240H459" stroke="#DBE9AF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="280" cy="240" r="6" fill="#DBE9AF"/>
+              <circle cx="421" cy="132" r="5" fill="#DBE9AF"/>
+              <circle cx="151" cy="361" r="4" fill="#DBE9AF"/>
+              <circle cx="325" cy="68" r="3" fill="#DBE9AF"/>
+            </svg>
+            <span class="art-label art-label-top">CIENCIA + TECNOLOGÍA</span>
+            <span class="art-label art-label-bottom">INGENIERÍA PARA LA SALUD</span>
+          </div>
+          <div class="hero-bottom"><span>INVESTIGACIÓN · EDUCACIÓN · COMUNIDAD</span><a href="#novedades">EXPLORAR <span aria-hidden="true">↓</span></a></div>
+        </div>
+      </section>
 
-<p>This automatic page generator is the easiest way to create beautiful pages for all of your projects. Author your page content here <a href="https://guides.github.com/features/mastering-markdown/">using GitHub Flavored Markdown</a>, select a template crafted by a designer, and publish. After your page is generated, you can check out the new <code>gh-pages</code> branch locally. If you're using GitHub for Mac or GitHub for Windows, simply sync your repository and you'll see the new branch.</p>
+      <section class="section news-section" id="novedades" aria-labelledby="novedades-title">
+        <div class="section-heading">
+          <div><p class="section-kicker"><span>01</span> EN EL INSTITUTO</p><h2 id="novedades-title">Novedades<span class="title-dot">.</span></h2></div>
+          <p>Noticias, actividades y oportunidades de nuestra comunidad.</p>
+        </div>
+        <div class="empty-panel news-empty">
+          <div class="empty-icon" aria-hidden="true">✳</div>
+          <div><p class="panel-label">ACTUALIDAD</p><h3>Un espacio para estar al día</h3><p>Próximamente compartiremos aquí las novedades del instituto.</p></div>
+          <span class="panel-arrow" aria-hidden="true">↗</span>
+        </div>
+      </section>
 
-<h3>
-<a id="designer-templates" class="anchor" href="#designer-templates" aria-hidden="true"><span class="octicon octicon-link"></span></a>Designer Templates</h3>
+      <section class="section research-section" id="investigacion" aria-labelledby="investigacion-title">
+        <div class="section-heading">
+          <div><p class="section-kicker"><span>02</span> LO QUE HACEMOS</p><h2 id="investigacion-title">Investigar para<br><em>transformar.</em></h2></div>
+          <p>Conocé los grupos de investigación y sus espacios de trabajo.</p>
+        </div>
+        <div class="research-card">
+          <div class="research-card-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+            <span class="orbit-center"></span><span class="research-art-label">IIBM / INVESTIGACIÓN</span>
+          </div>
+          <div class="research-card-copy">
+            <p class="panel-label">GRUPOS DE INVESTIGACIÓN</p>
+            <h3>Ideas que conectan disciplinas</h3>
+            <p>Este espacio reunirá el listado de grupos y los enlaces a sus sitios o páginas.</p>
+            <div class="status-line"><span class="status-dot"></span> Información de grupos próximamente</div>
+          </div>
+        </div>
+      </section>
 
-<p>We've crafted some handsome templates for you to use. Go ahead and click 'Continue to layouts' to browse through them. You can easily go back to edit your page before publishing. After publishing your page, you can revisit the page generator and switch to another theme. Your Page content will be preserved.</p>
+      <section class="section teaching-section" id="materias" aria-labelledby="materias-title">
+        <div class="section-heading">
+          <div><p class="section-kicker"><span>03</span> ENSEÑANZA</p><h2 id="materias-title">Aprender, explorar,<br><em>compartir.</em></h2></div>
+          <p>La formación también es parte de nuestra comunidad.</p>
+        </div>
+        <div class="teaching-row">
+          <div class="teaching-number" aria-hidden="true">↗</div>
+          <div><p class="panel-label">MATERIAS</p><h3>Formación en ingeniería biomédica</h3><p>Próximamente encontrarás aquí las materias y sus enlaces correspondientes.</p></div>
+        </div>
+      </section>
 
-<h3>
-<a id="creating-pages-manually" class="anchor" href="#creating-pages-manually" aria-hidden="true"><span class="octicon octicon-link"></span></a>Creating pages manually</h3>
+      <section class="history-section" id="historia" aria-labelledby="historia-title">
+        <div class="history-inner">
+          <div><p class="section-kicker"><span>04</span> NUESTRA HISTORIA</p><h2 id="historia-title">Un camino<br>en <em>construcción.</em></h2></div>
+          <div class="history-copy"><span class="history-symbol" aria-hidden="true">✳</span><p>Detrás de cada investigación hay una historia compartida.</p><p class="history-note">Próximamente compartiremos el recorrido y los hitos del instituto.</p></div>
+        </div>
+      </section>
 
-<p>If you prefer to not use the automatic generator, push a branch named <code>gh-pages</code> to your repository to create a page manually. In addition to supporting regular HTML content, GitHub Pages support Jekyll, a simple, blog aware static site generator. Jekyll makes it easy to create site-wide headers and footers without having to copy them across every page. It also offers intelligent blog support and other advanced templating features.</p>
+      <section class="section organization-section" id="organizacion" aria-labelledby="organizacion-title">
+        <div class="section-heading">
+          <div><p class="section-kicker"><span>05</span> NUESTRA COMUNIDAD</p><h2 id="organizacion-title">El instituto, <em>por dentro.</em></h2></div>
+          <p>Las personas y los espacios que forman parte de la organización del IIBM.</p>
+        </div>
+        <div class="organization-grid">
+          <article class="organization-card"><span class="card-index">01 /</span><span class="card-icon" aria-hidden="true">↗</span><h3>Dirección</h3><p>Información sobre las autoridades del instituto, próximamente.</p></article>
+          <article class="organization-card"><span class="card-index">02 /</span><span class="card-icon" aria-hidden="true">↗</span><h3>Comisiones</h3><p>Información sobre las comisiones del instituto, próximamente.</p></article>
+          <article class="organization-card"><span class="card-index">03 /</span><span class="card-icon" aria-hidden="true">↗</span><h3>Contacto</h3><p>Los datos de contacto general estarán disponibles próximamente.</p></article>
+        </div>
+      </section>
+    </main>
 
-<h3>
-<a id="authors-and-contributors" class="anchor" href="#authors-and-contributors" aria-hidden="true"><span class="octicon octicon-link"></span></a>Authors and Contributors</h3>
-
-<p>You can <a href="https://github.com/blog/821" class="user-mention">@mention</a> a GitHub username to generate a link to their profile. The resulting <code>&lt;a&gt;</code> element will link to the contributor's GitHub Profile. For example: In 2007, Chris Wanstrath (<a href="https://github.com/defunkt" class="user-mention">@defunkt</a>), PJ Hyett (<a href="https://github.com/pjhyett" class="user-mention">@pjhyett</a>), and Tom Preston-Werner (<a href="https://github.com/mojombo" class="user-mention">@mojombo</a>) founded GitHub.</p>
-
-<h3>
-<a id="support-or-contact" class="anchor" href="#support-or-contact" aria-hidden="true"><span class="octicon octicon-link"></span></a>Support or Contact</h3>
-
-<p>Having trouble with Pages? Check out our <a href="https://help.github.com/pages">documentation</a> or <a href="https://github.com/contact">contact support</a> and we’ll help you sort it out.</p>
-
-      <footer class="site-footer">
-
-        <span class="site-footer-credits">This page was generated by <a href="https://pages.github.com">GitHub Pages</a> using the <a href="https://github.com/jasonlong/cayman-theme">Cayman theme</a> by <a href="https://twitter.com/jasonlong">Jason Long</a>.</span>
-      </footer>
-
-    </section>
-
-  
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div><a class="footer-brand" href="#inicio" aria-label="IIBM, ir al inicio"><img src="files/logoiibm.svg" alt="" width="605" height="165"></a></div>
+        <div class="footer-nav"><p>EXPLORAR</p><a href="#novedades">Novedades</a><a href="#investigacion">Investigación</a><a href="#materias">Materias</a></div>
+        <div class="footer-nav"><p>INSTITUTO</p><a href="#historia">Historia</a><a href="#organizacion">Organización y contacto</a></div>
+        <a class="back-to-top" href="#inicio">VOLVER ARRIBA <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="footer-bottom"><span>INSTITUTO DE INGENIERÍA BIOMÉDICA</span><span>CIENCIA, INGENIERÍA Y SALUD</span></div>
+    </footer>
   </body>
 </html>
-
