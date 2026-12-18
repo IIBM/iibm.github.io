@@ -41,12 +41,21 @@ export function groupDetails(html) {
   const lines = contact.split('\n').map(line => line.replace(/\u200b/g, '').trim()).filter(Boolean);
   const responsible = lines.find(line => /^Responsable:/i.test(line));
   const email = contact.match(/[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}/)?.[0];
+  const topicSection = text.match(/\*\*Áreas temáticas:\*\*([\s\S]*?)(?:\n\s*---|\n\s*\*\*|$)/i)?.[1];
+  if (!topicSection) throw new Error('No se encontraron las áreas temáticas del grupo');
+  const topics = topicSection.split('\n')
+    .map(line => line.trim().match(/^\.\s+(.+)/)?.[1])
+    .filter(Boolean)
+    .map(topic => topic.split(/[:(]/, 1)[0].trim())
+    .filter(Boolean);
+  if (!topics.length) throw new Error('No se encontraron temas válidos del grupo');
   const links = (page.menu_lateral?.links ?? []).map(link => link.navegacion);
   if (links.some(link => !link?.nombre || !link.seo_url)) throw new Error('Enlace lateral inválido');
   return {
     affiliation: lines[0],
     ...(responsible && { responsible: responsible.replace(/^Responsable:\s*/i, '') }),
     ...(email && { email }),
+    topics,
     links: links.map(link => ({ name: link.nombre, url: sourceUrl(link.seo_url) })),
   };
 }
