@@ -20,14 +20,14 @@ test('extracts group names and resolves both FIUBA link formats', () => {
 
 test('extracts contacts and linked pages without inventing missing fields', () => {
   const html = fixture({
-    componentes: [{ __component: 'paginas.texto-con-formato', texto: '**Contacto:**  \nInstituto de prueba  \nResponsable: Dra. Ejemplo  \nCorreo: [test@example.org](mailto:test@example.org)\n\n---' }],
+    componentes: [{ __component: 'paginas.texto-con-formato', texto: '**Contacto:**  \nInstituto de prueba  \nResponsable: Dra. Ejemplo  \nCorreo: [test@example.org](mailto:test@example.org)\n\n---\n\n**Áreas temáticas:**\n. Tema uno\n. Tema dos: descripción\n. Tema tres (detalle)\n\n**Otra sección:**\n. No incluir' }],
     menu_lateral: { links: [{ navegacion: { nombre: 'Integrantes', seo_url: '/grupo/integrantes' } }] },
   });
   assert.deepEqual(groupDetails(html), {
-    affiliation: 'Instituto de prueba', responsible: 'Dra. Ejemplo', email: 'test@example.org',
+    affiliation: 'Instituto de prueba', responsible: 'Dra. Ejemplo', email: 'test@example.org', topics: ['Tema uno', 'Tema dos', 'Tema tres'],
     links: [{ name: 'Integrantes', url: 'https://www.fi.uba.ar/grupo/integrantes' }],
   });
-  assert.deepEqual(groupDetails(fixture({ componentes: [{ __component: 'paginas.texto-con-formato', texto: '**Contacto:**\nDepartamento\n\n---' }] })), { affiliation: 'Departamento', links: [] });
+  assert.deepEqual(groupDetails(fixture({ componentes: [{ __component: 'paginas.texto-con-formato', texto: '**Contacto:**\nDepartamento\n\n---\n\n**Áreas temáticas:**\n. Tema' }] })), { affiliation: 'Departamento', topics: ['Tema'], links: [] });
 });
 
 test('fails explicitly when FIUBA markup changes or links point elsewhere', () => {
@@ -35,4 +35,5 @@ test('fails explicitly when FIUBA markup changes or links point elsewhere', () =
   assert.throws(() => groupLinks(fixture({ componentes: [] })), /enlaces válidos/);
   assert.throws(() => groupLinks(fixture({ componentes: [{ __component: 'paginas.navegacion-listado', links: [{ navegacion: { nombre: 'A', seo_url: 'https://example.org/' } }] }] })), /inválido/);
   assert.throws(() => groupDetails(fixture({ componentes: [{ __component: 'paginas.texto-con-formato', texto: 'Sin contacto' }] })), /contacto/);
+  assert.throws(() => groupDetails(fixture({ componentes: [{ __component: 'paginas.texto-con-formato', texto: '**Contacto:**\nDepartamento\n\n---' }] })), /áreas temáticas/);
 });
